@@ -3,7 +3,7 @@
 ## 1. Project Title
 
 **Library Manager with File Storage and Automated JUnit 5 Testing**  
-Edvyro Java Development Internship — **Task 2** & **Task 4**
+Edvyro Java Development Internship — **Task 3** & **Task 4**
 
 ## 2. Project Overview
 
@@ -336,4 +336,4 @@ Exiting without saving changes. Goodbye!
 ## 14. Author
 
 **Sarath G.**  
-Edvyro Java Development Internship — Task 2 & Task 4
+Edvyro Java Development Internship — Task 3 & Task 4
